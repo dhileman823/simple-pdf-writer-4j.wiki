@@ -1,6 +1,6 @@
 Welcome to the simple-pdf-writer-4j wiki!
 
-simple-pdf-writer-4j is a simple java library for creating PDF files from scratch. It is built on top of Apache's PDFBox, and supports tables, making it much easier to position elements using rows and columns.
+simple-pdf-writer-4j is a simple java library for creating PDF files from scratch. It is built on top of Apache's PDFBox, but is based on tables, making it much easier to position elements using rows and columns.
 
 Example:
 
