@@ -10,7 +10,7 @@ Example:
 	writer.breakLine();
 
 	Table table = writer.newTable();
-	table.setBorderColor(new Color(0,0,0));
+	table.setBorderColor(new Color(0,0,0)); //remove line for no border
 
 	table.newColumn().setWidth(100);
 	table.newColumn().setWidth(300);
